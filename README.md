@@ -7,3 +7,4 @@ Free browser trial of Rental Deal & Cashflow Analyzer v1.0 — underwrite rental
 - Trial limits: 2 deals on the board · 5-year projection (exit year ≤ 5) · CSV/JSON locked · trial watermark on A4 print
 - Informational underwriting calculator software — not real estate, investment, legal or tax advice. Estimates only.
 - 100% offline single HTML file · no account · no CDN · no trackers · data stays in your browser's localStorage.
+- Support: ellootools@gmail.com — include the email and order number you used at checkout.
